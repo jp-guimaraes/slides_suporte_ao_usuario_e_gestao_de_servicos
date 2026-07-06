@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Homes on Suporte ao Usuário e Gestão de Serviços</title>
+    <link>https://jp-guimaraes.github.io/slides_manu09/home/</link>
+    <description>Recent content in Homes on Suporte ao Usuário e Gestão de Serviços</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://jp-guimaraes.github.io/slides_manu09/home/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://jp-guimaraes.github.io/slides_manu09/home/1_abertura/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jp-guimaraes.github.io/slides_manu09/home/1_abertura/</guid>
+      <description>&lt;section data-shortcode-section&gt;&#xA;&lt;h1 id=&#34;abertura-e-contextualização&#34;&gt;Abertura e Contextualização&lt;/h1&gt;&#xA;&lt;p&gt;&amp;ldquo;O que acontece no IFRN quando a internet do laboratório cai?&amp;rdquo;&lt;/p&gt;&#xA;&lt;p&gt;&amp;ldquo;Quem vocês procuram?&amp;rdquo;&lt;/p&gt;&#xA;&lt;aside class=&#34;notes&#34;&gt;&lt;p&gt;~20 min. Provocar a turma com a pergunta antes de qualquer definição — deixar&#xA;alguns alunos responderem antes de seguir para o próximo slide.&lt;/p&gt;&#xA;&lt;/aside&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;central-de-serviços&#34;&gt;Central de Serviços&lt;/h1&gt;&#xA;&lt;h2 id=&#34;service-desk&#34;&gt;Service Desk&lt;/h2&gt;&#xA;&lt;p&gt;O &lt;strong&gt;ponto único de contato&lt;/strong&gt; entre o usuário e a equipe de TI.&lt;/p&gt;&#xA;&lt;p&gt;Todo problema, dúvida ou pedido passa por ali antes de chegar em quem resolve.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://jp-guimaraes.github.io/slides_manu09/home/2_evento_incidente_solicitacao/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jp-guimaraes.github.io/slides_manu09/home/2_evento_incidente_solicitacao/</guid>
+      <description>&lt;section data-shortcode-section&gt;&#xA;&lt;h1 id=&#34;evento-incidente-ou-solicitação&#34;&gt;Evento, Incidente ou Solicitação?&lt;/h1&gt;&#xA;&lt;p&gt;Três coisas bem diferentes chegam na Central de Serviços — e cada uma é tratada&#xA;de um jeito.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;evento&#34;&gt;Evento&lt;/h1&gt;&#xA;&lt;p&gt;Qualquer ocorrência &lt;strong&gt;detectável&lt;/strong&gt; que tenha significado para a gestão da&#xA;infraestrutura de TI.&lt;/p&gt;&#xA;&lt;p&gt;Exemplo: &amp;ldquo;o uso de CPU do servidor chegou a 80%&amp;rdquo;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Não interrompe&lt;/strong&gt; o trabalho do usuário.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;incidente&#34;&gt;Incidente&lt;/h1&gt;&#xA;&lt;p&gt;Uma &lt;strong&gt;interrupção não planejada&lt;/strong&gt; ou redução na qualidade de um serviço de TI.&lt;/p&gt;&#xA;&lt;p&gt;Exemplos: &amp;ldquo;o computador da secretaria não liga&amp;rdquo;, &amp;ldquo;a impressora travou&amp;rdquo;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://jp-guimaraes.github.io/slides_manu09/home/3_jornada_priorizacao_niveis/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jp-guimaraes.github.io/slides_manu09/home/3_jornada_priorizacao_niveis/</guid>
+      <description>&lt;section data-shortcode-section&gt;&#xA;&lt;h1 id=&#34;a-jornada-do-chamado&#34;&gt;A Jornada do Chamado&lt;/h1&gt;&#xA;&lt;p&gt;Um chamado &amp;ldquo;viaja&amp;rdquo; por um sistema de ticketing, passando por níveis de suporte&#xA;até ser resolvido.&lt;/p&gt;&#xA;&lt;p&gt;Fluxo do Ciclo de Vida de um Incidente (Modelo ITIL). Fonte: ITIL® Wiki&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;mas-antes-qual-chamado-é-urgente&#34;&gt;Mas antes: qual chamado é urgente?&lt;/h1&gt;&#xA;&lt;p&gt;Nem todo incidente é atendido na ordem em que chegou. A &lt;strong&gt;prioridade&lt;/strong&gt; decide&#xA;quem é atendido primeiro.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;matriz-de-priorização&#34;&gt;Matriz de Priorização&lt;/h1&gt;&#xA;&lt;h2 id=&#34;impacto-x-urgência&#34;&gt;Impacto x Urgência&lt;/h2&gt;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th&gt;&lt;/th&gt;&#xA;          &lt;th&gt;Urgência baixa&lt;/th&gt;&#xA;          &lt;th&gt;Urgência alta&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;strong&gt;Impacto alto&lt;/strong&gt;&lt;/td&gt;&#xA;          &lt;td&gt;Alta prioridade&lt;/td&gt;&#xA;          &lt;td&gt;&lt;strong&gt;Crítico&lt;/strong&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;strong&gt;Impacto baixo&lt;/strong&gt;&lt;/td&gt;&#xA;          &lt;td&gt;Baixa prioridade&lt;/td&gt;&#xA;          &lt;td&gt;Média prioridade&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;Impacto = quantas pessoas / quão crítico é o serviço afetado.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://jp-guimaraes.github.io/slides_manu09/home/4_ferramentas_etica/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jp-guimaraes.github.io/slides_manu09/home/4_ferramentas_etica/</guid>
+      <description>&lt;section data-shortcode-section&gt;&#xA;&lt;h1 id=&#34;ferramentas-de-suporte-remoto&#34;&gt;Ferramentas de Suporte Remoto&lt;/h1&gt;&#xA;&lt;p&gt;RustDesk, AnyDesk, ou o próprio Acesso Remoto do Windows.&lt;/p&gt;&#xA;&lt;p&gt;Preferência por ferramentas &lt;strong&gt;gratuitas/open-source&lt;/strong&gt; ou homologadas pela&#xA;instituição — RustDesk evita problemas de licença comercial.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;um-sistema-de-chamados-real&#34;&gt;Um sistema de chamados real&lt;/h1&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images/glpi-tickets.png&#34; alt=&#34;Tela de tickets de um sistema GLPI, mostrando contadores de chamados em aberto, pendentes, atribuídos e resolvidos&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;GLPI — instância pública de demonstração. Repare nos contadores: &lt;em&gt;Incoming&lt;/em&gt;,&#xA;&lt;em&gt;Pending&lt;/em&gt;, &lt;em&gt;Assigned&lt;/em&gt;, &lt;em&gt;Solved&lt;/em&gt;, &lt;em&gt;Closed&lt;/em&gt; — é a jornada do chamado que acabamos&#xA;de ver, dentro de um sistema real.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+	<meta name="generator" content="Hugo 0.160.1">
+    <meta charset="utf-8">
+<title>Suporte ao Usuário e Gestão de Serviços</title>
+
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="/slides_manu09/reveal-js/css/reset.css">
+<link rel="stylesheet" href="/slides_manu09/reveal-js/css/reveal.css"><link rel="stylesheet" href="/slides_manu09/robot-lung.css" id="theme"><link rel="stylesheet" href="/slides_manu09/highlight-js/color-brewer.min.css">
+    
+  </head>
+  <body>
+    
+    <div class="reveal">
+      <div class="slides">
+  
+
+    <section><h1 id="suporte-ao-usuário-e-gestão-de-serviços">Suporte ao Usuário e Gestão de Serviços</h1>
+<p>Central de Serviços, Incidentes e Atendimento Remoto</p>
+<p>Manutenção de Computadores — Técnico Integrado em Informática</p>
+<p><a href="https://jp-guimaraes.github.io/">🌐 João Paulo Guimarães</a></p>
+</section>
+
+  
+
+    <section>
+
+<section data-shortcode-section>
+<h1 id="abertura-e-contextualização">Abertura e Contextualização</h1>
+<p>&ldquo;O que acontece no IFRN quando a internet do laboratório cai?&rdquo;</p>
+<p>&ldquo;Quem vocês procuram?&rdquo;</p>
+<aside class="notes"><p>~20 min. Provocar a turma com a pergunta antes de qualquer definição — deixar
+alguns alunos responderem antes de seguir para o próximo slide.</p>
+</aside>
+</section><section>
+<h1 id="central-de-serviços">Central de Serviços</h1>
+<h2 id="service-desk">Service Desk</h2>
+<p>O <strong>ponto único de contato</strong> entre o usuário e a equipe de TI.</p>
+<p>Todo problema, dúvida ou pedido passa por ali antes de chegar em quem resolve.</p>
+<aside class="notes"><p>Conectar com a resposta da turma: o &ldquo;quem vocês procuram&rdquo; do slide anterior é,
+na prática, a Central de Serviços — mesmo que informal.</p>
+</aside>
+
+</section>
+</section>
+    <section>
+
+<section data-shortcode-section>
+<h1 id="evento-incidente-ou-solicitação">Evento, Incidente ou Solicitação?</h1>
+<p>Três coisas bem diferentes chegam na Central de Serviços — e cada uma é tratada
+de um jeito.</p>
+</section><section>
+<h1 id="evento">Evento</h1>
+<p>Qualquer ocorrência <strong>detectável</strong> que tenha significado para a gestão da
+infraestrutura de TI.</p>
+<p>Exemplo: &ldquo;o uso de CPU do servidor chegou a 80%&rdquo;.</p>
+<p><strong>Não interrompe</strong> o trabalho do usuário.</p>
+</section><section>
+<h1 id="incidente">Incidente</h1>
+<p>Uma <strong>interrupção não planejada</strong> ou redução na qualidade de um serviço de TI.</p>
+<p>Exemplos: &ldquo;o computador da secretaria não liga&rdquo;, &ldquo;a impressora travou&rdquo;.</p>
+<p><strong>Interrompe</strong> o trabalho de alguém agora.</p>
+</section><section>
+<h1 id="solicitação-de-serviço">Solicitação de Serviço</h1>
+<p>Um <strong>pedido previsível</strong> do usuário — não é uma falha, é algo que ele sabe que
+pode pedir.</p>
+<p>Exemplos: &ldquo;preciso de um usuário novo no sistema&rdquo;, &ldquo;meu mouse quebrou, preciso
+de outro&rdquo;, &ldquo;quero instalar um programa&rdquo;.</p>
+<p>Segue um fluxo padrão de atendimento, sem a urgência de um incidente.</p>
+</section><section>
+<h1 id="resumo">Resumo</h1>
+<table>
+  <thead>
+      <tr>
+          <th></th>
+          <th>Evento</th>
+          <th>Incidente</th>
+          <th>Solicitação</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>O que é</td>
+          <td>sinal da infraestrutura</td>
+          <td>falha / interrupção</td>
+          <td>pedido previsível</td>
+      </tr>
+      <tr>
+          <td>Interrompe o usuário?</td>
+          <td>não</td>
+          <td>sim</td>
+          <td>não</td>
+      </tr>
+      <tr>
+          <td>Exemplo</td>
+          <td>CPU do servidor em 80%</td>
+          <td>impressora travou</td>
+          <td>pedido de usuário novo</td>
+      </tr>
+  </tbody>
+</table>
+<aside class="notes"><p>~30 min. O ponto chave: nem tudo que chega na Central de Serviços é um
+&ldquo;problema&rdquo; — separar as três categorias evita que o time trate um pedido
+rotineiro com a mesma urgência de uma falha real.</p>
+</aside>
+
+</section>
+</section>
+    <section>
+
+<section data-shortcode-section>
+<h1 id="a-jornada-do-chamado">A Jornada do Chamado</h1>
+<p>Um chamado &ldquo;viaja&rdquo; por um sistema de ticketing, passando por níveis de suporte
+até ser resolvido.</p>
+<p>Fluxo do Ciclo de Vida de um Incidente (Modelo ITIL). Fonte: ITIL® Wiki</p>
+</section><section>
+<h1 id="mas-antes-qual-chamado-é-urgente">Mas antes: qual chamado é urgente?</h1>
+<p>Nem todo incidente é atendido na ordem em que chegou. A <strong>prioridade</strong> decide
+quem é atendido primeiro.</p>
+</section><section>
+<h1 id="matriz-de-priorização">Matriz de Priorização</h1>
+<h2 id="impacto-x-urgência">Impacto x Urgência</h2>
+<table>
+  <thead>
+      <tr>
+          <th></th>
+          <th>Urgência baixa</th>
+          <th>Urgência alta</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>Impacto alto</strong></td>
+          <td>Alta prioridade</td>
+          <td><strong>Crítico</strong></td>
+      </tr>
+      <tr>
+          <td><strong>Impacto baixo</strong></td>
+          <td>Baixa prioridade</td>
+          <td>Média prioridade</td>
+      </tr>
+  </tbody>
+</table>
+<p>Impacto = quantas pessoas / quão crítico é o serviço afetado.</p>
+</section><section>
+<h1 id="priorização--exemplos">Priorização — exemplos</h1>
+<p><strong>Crítico</strong>: o servidor da secretaria caiu no dia da matrícula.</p>
+<p>(impacto alto + urgência alta)</p>
+<p><strong>Baixa prioridade</strong>: o papel de parede de um computador sumiu.</p>
+<p>(impacto baixo + urgência baixa)</p>
+</section><section>
+<h1 id="nível-1--triagem-e-suporte-básico">Nível 1 — Triagem e Suporte Básico</h1>
+<p>Primeiro contato. Resolve problemas rápidos: senhas, cabos soltos, dúvidas
+simples.</p>
+<p>Se não resolver, <strong>escala</strong> para o N2.</p>
+</section><section>
+<h1 id="nível-2--suporte-técnico-local">Nível 2 — Suporte Técnico Local</h1>
+<p>Problemas mais complexos, que exigem visita física ou diagnóstico avançado de
+hardware/software.</p>
+</section><section>
+<h1 id="nível-3--especialistas--fabricantes">Nível 3 — Especialistas / Fabricantes</h1>
+<p>Problemas críticos na infraestrutura, redes corporativas ou bugs no código do
+sistema.</p>
+<aside class="notes"><p>~40 min. Depois da matriz, retomar N1/N2/N3 explicando que a prioridade
+definida na matriz é o que determina o quão rápido cada nível precisa agir —
+não só para quem escala.</p>
+</aside>
+
+</section>
+</section>
+    <section>
+
+<section data-shortcode-section>
+<h1 id="ferramentas-de-suporte-remoto">Ferramentas de Suporte Remoto</h1>
+<p>RustDesk, AnyDesk, ou o próprio Acesso Remoto do Windows.</p>
+<p>Preferência por ferramentas <strong>gratuitas/open-source</strong> ou homologadas pela
+instituição — RustDesk evita problemas de licença comercial.</p>
+</section><section>
+<h1 id="um-sistema-de-chamados-real">Um sistema de chamados real</h1>
+<p><img src="images/glpi-tickets.png" alt="Tela de tickets de um sistema GLPI, mostrando contadores de chamados em aberto, pendentes, atribuídos e resolvidos"></p>
+<p>GLPI — instância pública de demonstração. Repare nos contadores: <em>Incoming</em>,
+<em>Pending</em>, <em>Assigned</em>, <em>Solved</em>, <em>Closed</em> — é a jornada do chamado que acabamos
+de ver, dentro de um sistema real.</p>
+</section><section>
+<h1 id="antes-de-conectar-checklist-ético-e-lgpd">Antes de conectar: checklist ético e LGPD</h1>
+<p>Acessar o computador de outra pessoa remotamente exige responsabilidade.</p>
+<ol>
+<li><strong>Pedir consentimento</strong> explícito antes de conectar.</li>
+<li><strong>Avisar o que será acessado</strong> (ex: &ldquo;vou olhar as configurações de rede&rdquo;).</li>
+<li><strong>Não abrir</strong> arquivos, fotos ou mensagens pessoais.</li>
+<li><strong>Encerrar a sessão</strong> ao concluir o atendimento.</li>
+<li><strong>Registrar o atendimento</strong> — o que foi feito, quando, por quem.</li>
+</ol>
+
+</section>
+</section>
+
+</div>
+      
+
+    </div>
+<script type="text/javascript" src=/slides_manu09/reveal-hugo/object-assign.js></script>
+
+<a href="/slides_manu09/reveal-js/css/print/" id="print-location" style="display: none;"></a>
+<script type="text/javascript">
+  var printLocationElement = document.getElementById('print-location');
+  var link = document.createElement('link');
+  link.rel = 'stylesheet';
+  link.type = 'text/css';
+  link.href = printLocationElement.href + (window.location.search.match(/print-pdf/gi) ? 'pdf.css' : 'paper.css');
+  document.getElementsByTagName('head')[0].appendChild(link);
+</script>
+
+<script type="application/json" id="reveal-hugo-site-params">null</script>
+<script type="application/json" id="reveal-hugo-page-params">{"custom_theme":"robot-lung.css","highlight_theme":"color-brewer","margin":0.2,"transition":"slide","transition_speed":"fast"}</script>
+
+<script src="/slides_manu09/reveal-js/js/reveal.js"></script>
+
+<script type="text/javascript">
+  
+  
+  function camelize(map) {
+    if (map) {
+      Object.keys(map).forEach(function(k) {
+        newK = k.replace(/(\_\w)/g, function(m) { return m[1].toUpperCase() });
+        if (newK != k) {
+          map[newK] = map[k];
+          delete map[k];
+        }
+      });
+    }
+    return map;
+  }
+  
+  var revealHugoDefaults = { center: true, controls: true, history: true, progress: true, transition: "slide" };
+  var revealHugoSiteParams = JSON.parse(document.getElementById('reveal-hugo-site-params').innerHTML);
+  var revealHugoPageParams = JSON.parse(document.getElementById('reveal-hugo-page-params').innerHTML);
+  
+  var options = Object.assign({},
+    camelize(revealHugoDefaults),
+    camelize(revealHugoSiteParams),
+    camelize(revealHugoPageParams));
+  Reveal.initialize(options);
+</script>
+
+
+  
+  
+  <script type="text/javascript" src="/slides_manu09/reveal-js/plugin/markdown/marked.js"></script>
+  
+  <script type="text/javascript" src="/slides_manu09/reveal-js/plugin/markdown/markdown.js"></script>
+  
+  <script type="text/javascript" src="/slides_manu09/reveal-js/plugin/highlight/highlight.js"></script>
+  
+  <script type="text/javascript" src="/slides_manu09/reveal-js/plugin/zoom-js/zoom.js"></script>
+  
+  
+  <script type="text/javascript" src="/slides_manu09/reveal-js/plugin/notes/notes.js"></script>
+
+
+
+    
+    
+  </body>
+</html>
